@@ -1,1 +1,1 @@
-[ああああ](https://github.com/yuuma0207/vae-book/wiki/20240104#nnmodule%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+[nn.Moduleの勉強](https://github.com/yuuma0207/vae-book/wiki/20240104#nnmodule%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
